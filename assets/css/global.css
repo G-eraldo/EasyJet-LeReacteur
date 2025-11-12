@@ -1,0 +1,25 @@
+*,
+a,
+footer {
+  font-family: easyJet Rounded Book, sans-serif;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  margin: 0 auto;
+  max-width: 960px;
+}
+
+h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* hide by default */
+.phone-display {
+  display: none;
+}
+
+.white-icon {
+  color: white;
+}

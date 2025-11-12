@@ -1,0 +1,38 @@
+.triple-imgs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 50px;
+}
+
+.triple-imgs img {
+  display: block;
+  height: 220px;
+  width: 285px;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #bbb;
+}
+
+.triple-imgs > div {
+  position: relative;
+}
+
+.triple-imgs-absolute {
+  position: absolute;
+  top: 0px;
+  height: 220px;
+  width: 285px;
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.triple-imgs-absolute h4 {
+  font-size: 30px;
+}
+
+.triple-imgs-absolute p {
+  font-size: 20px;
+}

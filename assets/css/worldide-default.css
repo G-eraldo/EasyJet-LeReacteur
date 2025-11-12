@@ -1,0 +1,51 @@
+.worldwide-default {
+  margin-bottom: 20px;
+  box-shadow: 0 0 5px #bbb;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.worldwide-default > div {
+  padding: 10px;
+}
+
+.worldwide-default p {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.worldwide-default button {
+  background-color: #f70;
+  color: white;
+  border: none;
+  padding: 8px 30px;
+  border-radius: 2px;
+}
+
+.worldwide-default img {
+  width: 640px;
+}
+
+.worldwide-default > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+/* worldwild*/
+
+.worldwide img {
+  height: 250px;
+  object-fit: cover;
+  object-position: right top;
+  display: block;
+}
+
+/* bretage */
+.worldwide2 img {
+  height: 305px;
+  object-fit: cover;
+  object-position: right top;
+  display: block;
+}
